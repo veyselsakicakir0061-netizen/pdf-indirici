@@ -1,2 +1,1 @@
-Konu araştırma: yazdığın konuyu TDV İslâm Ansiklopedisi'nde arar
-Yazar, konuyla ilgili kısımlar ve kaynakça ekranda
+Konu araştırınca uygulamanın kapanması düzeltildi
