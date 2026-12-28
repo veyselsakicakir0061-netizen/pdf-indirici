@@ -1,1 +1,2 @@
-Fixed: the app closed when Read aloud was opened
+At least 60 frames per second
+Smoother list and progress bar
