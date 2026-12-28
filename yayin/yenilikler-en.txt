@@ -1,5 +1,1 @@
-Search inside PDFs
-Read aloud with the screen off
-Add PDFs from the phone, select several, file details
-Separate place for Word, Excel, EPUB, ZIP
-Archive copies of dead links
+Fixed: the app closed when Read aloud was opened
