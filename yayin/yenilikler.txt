@@ -1,2 +1,2 @@
-Ana ekranda Özellikler düğmesi
-Bütün özellikler tek sayfada, dokununca başlar
+Uygulama dili: Türkçe veya English
+Sesli okuma dili: Otomatik, Türkçe veya English
