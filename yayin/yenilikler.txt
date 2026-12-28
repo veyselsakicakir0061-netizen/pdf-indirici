@@ -1,4 +1,4 @@
-DNS hız testi ve engellenen istek sayacı
-Bildirim panelinde DNS kutucuğu
-Proton VPN düğmesi
-Tek dokunuşla iz silme
+Listede PDF kapakları ve favoriler
+Aynı dosya uyarısı
+Sesli okuma (ayarlardan açılır)
+Yazdırma, ana ekran widget'ı, istatistik
