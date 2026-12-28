@@ -1,3 +1,4 @@
-Web sayfasındaki PDF'leri bulup seçerek indirme
-Dosyalarda arama ve ad değiştirme
-DNS seçimi: Google, Cloudflare, AdGuard
+DNS hız testi ve engellenen istek sayacı
+Bildirim panelinde DNS kutucuğu
+Proton VPN düğmesi
+Tek dokunuşla iz silme
