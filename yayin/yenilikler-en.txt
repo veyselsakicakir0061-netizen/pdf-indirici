@@ -1,2 +1,5 @@
-App language: Turkish or English
-Read-aloud language: Automatic, Turkish or English
+Search inside PDFs
+Read aloud with the screen off
+Add PDFs from the phone, select several, file details
+Separate place for Word, Excel, EPUB, ZIP
+Archive copies of dead links
