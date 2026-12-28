@@ -1,5 +1,1 @@
-PDF içinde arama
-Ekran kapalıyken sesli okuma
-Telefondan PDF ekleme, toplu seçim, dosya bilgisi
-Word, Excel, EPUB, ZIP için ayrı bölüm
-Silinmiş linkin arşiv kopyası
+Sesli oku açılınca uygulamanın kapanması düzeltildi
