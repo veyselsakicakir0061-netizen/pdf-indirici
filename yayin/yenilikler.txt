@@ -1,1 +1,2 @@
-Sesli oku açılınca uygulamanın kapanması düzeltildi
+Ekran hızı en az 60 kare
+Daha akıcı liste ve ilerleme çubuğu
