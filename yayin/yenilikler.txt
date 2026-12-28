@@ -1,2 +1,5 @@
-Uygulama dili: Türkçe veya English
-Sesli okuma dili: Otomatik, Türkçe veya English
+PDF içinde arama
+Ekran kapalıyken sesli okuma
+Telefondan PDF ekleme, toplu seçim, dosya bilgisi
+Word, Excel, EPUB, ZIP için ayrı bölüm
+Silinmiş linkin arşiv kopyası
