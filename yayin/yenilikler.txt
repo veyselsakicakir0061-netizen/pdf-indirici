@@ -1,2 +1,2 @@
-Sitede PDF ara: bütün siteyi gezer
-Kelimeye göre süzme, seçip toplu indirme
+Telefondan PDF ekle düğmesi ana ekranda
+Özellikler sayfasında kaybolan kare düzeltildi

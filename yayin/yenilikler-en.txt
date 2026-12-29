@@ -1,2 +1,2 @@
-Search a whole site for PDFs
-Filter by word, pick and download together
+Add PDFs from the phone, now on the main screen
+Fixed: a tile was missing on the Features page
