@@ -1,1 +1,2 @@
-Konu araştırmada Chicago stili dipnot ve kaynakça
+Atıflarda her maddenin kendi yazarı
+Bütün maddelerin atıfları tek listede
