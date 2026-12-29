@@ -1,2 +1,2 @@
-Atıflarda her maddenin kendi yazarı
-Bütün maddelerin atıfları tek listede
+Sitede PDF ara: bütün siteyi gezer
+Kelimeye göre süzme, seçip toplu indirme
