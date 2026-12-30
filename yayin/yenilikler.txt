@@ -1,2 +1,2 @@
-OCR arka planda çalışır: uygulamadan çıkabilir, ekranı kapatabilirsin
-İlerleme ve sonuç bildirimde görünür
+OCR hızlandı: birkaç sayfayı aynı anda okur
+Daha hızlı dil modeli, aynı doğruluk

@@ -1,2 +1,2 @@
-OCR works in the background: leave the app or turn the screen off
-Progress and result appear in a notification
+Faster OCR: reads several pages at the same time
+Faster language model, same accuracy
