@@ -1,2 +1,2 @@
-Metin tanı (OCR): taranmış PDF'in yazısını okur, internetsiz çalışır
-Bitince OCR'li PDF kalır, OCR'siz olan telefondan silinir
+OCR arka planda çalışır: uygulamadan çıkabilir, ekranı kapatabilirsin
+İlerleme ve sonuç bildirimde görünür
