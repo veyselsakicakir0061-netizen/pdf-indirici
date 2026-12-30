@@ -1,2 +1,2 @@
-Recognize text (OCR): reads scanned PDFs, works offline
-When done, the PDF with OCR stays and the one without is deleted
+OCR works in the background: leave the app or turn the screen off
+Progress and result appear in a notification
