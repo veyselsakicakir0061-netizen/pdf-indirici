@@ -1,2 +1,2 @@
-Add PDFs from the phone, now on the main screen
-Fixed: a tile was missing on the Features page
+Recognize text (OCR): reads scanned PDFs, works offline
+When done, the PDF with OCR stays and the one without is deleted

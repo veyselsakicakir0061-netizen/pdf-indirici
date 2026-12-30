@@ -1,2 +1,2 @@
-Telefondan PDF ekle düğmesi ana ekranda
-Özellikler sayfasında kaybolan kare düzeltildi
+Metin tanı (OCR): taranmış PDF'in yazısını okur, internetsiz çalışır
+Bitince OCR'li PDF kalır, OCR'siz olan telefondan silinir
